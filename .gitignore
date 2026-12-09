@@ -1,0 +1,21 @@
+# DATA PRIBADI / SINTETIS PRODI: jangan pernah diunggah ke repositori publik
+*.xlsx
+*.xls
+*.csv
+data/
+kunci_id_PRIVAT.csv
+hasil_prediksi_INTERNAL.csv
+hasil_prediksi_publik.csv
+
+# Model dan pelacakan eksperimen (dibuat ulang oleh notebook)
+*.joblib
+mlflow.db
+mlruns/
+mlartifacts/
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
